@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" rx="20" fill="url(#g1)"/>
+  <rect x="80" y="60" width="440" height="280" rx="16" fill="white" fill-opacity="0.15"/>
+  <text x="300" y="150" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="white">Learn to Code</text>
+  <text x="300" y="190" text-anchor="middle" font-family="sans-serif" font-size="16" fill="rgba(255,255,255,0.8)">Build Real Projects</text>
+  <text x="300" y="220" text-anchor="middle" font-family="sans-serif" font-size="16" fill="rgba(255,255,255,0.8)">Launch Your Career</text>
+  <rect x="210" y="260" width="180" height="44" rx="22" fill="white" fill-opacity="0.2"/>
+  <text x="300" y="287" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="white">Start Learning Today</text>
+  <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6c5ce7"/><stop offset="1" stop-color="#00cec9"/></linearGradient></defs>
+</svg>

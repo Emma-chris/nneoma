@@ -1,0 +1,174 @@
+You are an expert Frontend Instructor and Senior Web Designer.
+
+Create a complete beginner-to-intermediate HTML & CSS project called:
+
+"CareerCode Academy – Modern Educational Website"
+
+The purpose of this project is to help students learn and practice HTML5 and CSS3 by building a real-world website from scratch.
+
+Requirements:
+
+- Use ONLY HTML5 and CSS3.
+- Do NOT use JavaScript.
+- Do NOT use Bootstrap, Tailwind CSS, or any CSS framework.
+- Use semantic HTML throughout the project.
+- Follow clean code and best practices.
+- Ensure the website is fully responsive for mobile, tablet, and desktop devices.
+- Organize the code with proper comments and structure for teaching purposes.
+
+The project should teach students the following HTML concepts:
+
+- Semantic HTML elements
+- Headings and paragraphs
+- Links and navigation
+- Images
+- Lists
+- Tables
+- Forms
+- Sections and articles
+- Audio and video embedding
+- Accessibility basics
+
+The project should teach students the following CSS concepts:
+
+- Selectors
+- Colors
+- Typography
+- Box Model
+- Margin and Padding
+- Borders
+- Backgrounds
+- CSS Variables
+- Flexbox
+- CSS Grid
+- Positioning
+- Z-index
+- Pseudo-classes
+- Pseudo-elements
+- Hover Effects
+- Transitions
+- Animations
+- Media Queries
+- Responsive Design
+
+Build the following sections:
+
+1. Header
+   - Academy logo
+   - Navigation menu
+   - Join Now button
+
+2. Hero Section
+   - Large headline
+   - Supporting text
+   - Two call-to-action buttons
+   - Hero image
+
+3. About CareerCode Academy
+   - Academy description
+   - Mission card
+   - Vision card
+
+4. Popular Courses
+   Create six course cards:
+   - HTML Fundamentals
+   - CSS Fundamentals
+   - Responsive Web Design
+   - Flexbox & Grid Mastery
+   - Portfolio Development
+   - Landing Page Design
+
+   Each course card should contain:
+   - Image
+   - Course title
+   - Short description
+   - Enroll button
+
+5. Why Choose Us Section
+   Display feature cards:
+   - Expert Mentors
+   - Hands-on Projects
+   - Career Guidance
+   - Certificates
+   - Community Support
+   - Flexible Learning
+
+6. Student Testimonials
+   Create attractive testimonial cards using CSS.
+
+7. Statistics Section
+   Display:
+   - Students Trained
+   - Courses Available
+   - Projects Completed
+   - Success Stories
+
+8. Pricing Section
+   Create three pricing plans:
+   - Beginner
+   - Professional
+   - Premium
+
+   Highlight the recommended plan.
+
+9. Student Projects Gallery
+   Build a responsive CSS Grid image gallery.
+
+10. Frequently Asked Questions
+   Create FAQ cards using HTML and CSS.
+
+11. Contact Section
+   Include:
+   - Name field
+   - Email field
+   - Phone field
+   - Message field
+   - Submit button
+
+12. Footer
+   Include:
+   - Quick Links
+   - Courses
+   - Contact Information
+   - Social Media Links
+   - Copyright Information
+
+Design Requirements:
+
+- Modern academy-style design.
+- Professional typography.
+- Consistent spacing system.
+- Soft shadows.
+- Gradient hero section.
+- Hover animations on buttons and cards.
+- Smooth transitions.
+- Glassmorphism effect on selected cards.
+- Fully responsive layout using Flexbox and CSS Grid.
+- Mobile-first design approach.
+
+Folder Structure:
+
+CareerCode-Academy/
+│
+├── index.html
+│
+├── css/
+│   ├── style.css
+│   ├── responsive.css
+│   └── animations.css
+│
+├── images/
+│
+└── README.md
+
+Deliverables:
+
+1. Complete HTML code.
+2. Complete CSS code.
+3. Well-commented code for students.
+4. Step-by-step explanation of every section.
+5. Explanation of every HTML and CSS concept used.
+6. Best practices and learning notes after each major section.
+7. Challenges and exercises students can complete after finishing the project.
+
+The final result should look like a professional educational platform landing page while serving as a comprehensive HTML and CSS learning project for beginners.

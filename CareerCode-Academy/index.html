@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CareerCode Academy – Learn HTML, CSS, and modern web development from scratch. Build real projects and launch your tech career.">
+  <title>CareerCode Academy – Modern Educational Website</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ============================================ -->
+  <!-- 1. HEADER                                     -->
+  <!-- ============================================ -->
+  <header class="header" id="home">
+    <div class="container header__container">
+      <a href="#" class="header__logo" aria-label="CareerCode Academy Home">
+        <span class="header__logo-icon">&#60;/&#62;</span>
+        <span class="header__logo-text">CareerCode Academy</span>
+      </a>
+      <nav class="header__nav" aria-label="Main Navigation">
+        <ul class="header__nav-list">
+          <li><a href="#home" class="header__nav-link">Home</a></li>
+          <li><a href="#about" class="header__nav-link">About</a></li>
+          <li><a href="#courses" class="header__nav-link">Courses</a></li>
+          <li><a href="#testimonials" class="header__nav-link">Testimonials</a></li>
+          <li><a href="#pricing" class="header__nav-link">Pricing</a></li>
+          <li><a href="#contact" class="header__nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="btn btn--primary header__cta">Join Now</a>
+    </div>
+  </header>
+
+  <!-- ============================================ -->
+  <!-- 2. HERO SECTION                              -->
+  <!-- ============================================ -->
+  <section class="hero" id="hero">
+    <div class="container hero__container">
+      <div class="hero__content">
+        <h1 class="hero__title">Master Web Development<br><span class="hero__title-accent">From Zero to Career Ready</span></h1>
+        <p class="hero__description">Learn HTML, CSS, and modern web development through hands-on projects. No prior experience needed — just your ambition.</p>
+        <div class="hero__actions">
+          <a href="#courses" class="btn btn--primary btn--lg">Explore Courses</a>
+          <a href="#about" class="btn btn--secondary btn--lg">Learn More</a>
+        </div>
+      </div>
+      <div class="hero__image-wrapper">
+        <img src="images/hero.svg" alt="Students learning web development at CareerCode Academy" class="hero__image" width="600" height="400">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 3. ABOUT SECTION                             -->
+  <!-- ============================================ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">About CareerCode Academy</h2>
+        <p class="section__subtitle">Empowering the next generation of web developers through practical, project-based learning.</p>
+      </div>
+      <div class="about__grid">
+        <article class="about__content">
+          <p>CareerCode Academy was founded with a single mission: to make high-quality web development education accessible to everyone. Our project-driven curriculum ensures you build real-world skills, not just theory.</p>
+          <p>From semantic HTML to advanced CSS layouts, every concept is taught through hands-on exercises and complete website builds.</p>
+        </article>
+        <div class="about__cards">
+          <article class="card card--glass about__card">
+            <h3 class="card__title">Our Mission</h3>
+            <p>To equip students with industry-relevant frontend skills through immersive, project-based learning that mirrors real development workflows.</p>
+          </article>
+          <article class="card card--glass about__card">
+            <h3 class="card__title">Our Vision</h3>
+            <p>A world where anyone with determination can launch a successful tech career, regardless of their background or prior experience.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 4. POPULAR COURSES                           -->
+  <!-- ============================================ -->
+  <section class="courses section" id="courses">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">Popular Courses</h2>
+        <p class="section__subtitle">Choose from our curated path to master frontend development step by step.</p>
+      </div>
+      <div class="courses__grid">
+
+        <article class="card course-card">
+          <img src="images/course-html.svg" alt="HTML Fundamentals" class="course-card__image" width="300" height="180">
+          <div class="course-card__body">
+            <h3 class="course-card__title">HTML Fundamentals</h3>
+            <p class="course-card__desc">Master semantic HTML5, forms, tables, multimedia, and accessibility best practices from the ground up.</p>
+            <a href="#" class="btn btn--primary course-card__btn">Enroll Now</a>
+          </div>
+        </article>
+
+        <article class="card course-card">
+          <img src="images/course-css.svg" alt="CSS Fundamentals" class="course-card__image" width="300" height="180">
+          <div class="course-card__body">
+            <h3 class="course-card__title">CSS Fundamentals</h3>
+            <p class="course-card__desc">Learn selectors, box model, typography, colors, backgrounds, and the core principles of styling the web.</p>
+            <a href="#" class="btn btn--primary course-card__btn">Enroll Now</a>
+          </div>
+        </article>
+
+        <article class="card course-card">
+          <img src="images/course-responsive.svg" alt="Responsive Web Design" class="course-card__image" width="300" height="180">
+          <div class="course-card__body">
+            <h3 class="course-card__title">Responsive Web Design</h3>
+            <p class="course-card__desc">Build layouts that shine on every screen using mobile-first design, media queries, and fluid techniques.</p>
+            <a href="#" class="btn btn--primary course-card__btn">Enroll Now</a>
+          </div>
+        </article>
+
+        <article class="card course-card">
+          <img src="images/course-flexbox-grid.svg" alt="Flexbox & Grid Mastery" class="course-card__image" width="300" height="180">
+          <div class="course-card__body">
+            <h3 class="course-card__title">Flexbox & Grid Mastery</h3>
+            <p class="course-card__desc">Unlock the full power of Flexbox and CSS Grid to create complex, responsive layouts with minimal code.</p>
+            <a href="#" class="btn btn--primary course-card__btn">Enroll Now</a>
+          </div>
+        </article>
+
+        <article class="card course-card">
+          <img src="images/course-portfolio.svg" alt="Portfolio Development" class="course-card__image" width="300" height="180">
+          <div class="course-card__body">
+            <h3 class="course-card__title">Portfolio Development</h3>
+            <p class="course-card__desc">Design and build a stunning personal portfolio website that showcases your skills and projects to employers.</p>
+            <a href="#" class="btn btn--primary course-card__btn">Enroll Now</a>
+          </div>
+        </article>
+
+        <article class="card course-card">
+          <img src="images/course-landing.svg" alt="Landing Page Design" class="course-card__image" width="300" height="180">
+          <div class="course-card__body">
+            <h3 class="course-card__title">Landing Page Design</h3>
+            <p class="course-card__desc">Learn to craft high-conversion landing pages with modern design patterns, animations, and clear calls to action.</p>
+            <a href="#" class="btn btn--primary course-card__btn">Enroll Now</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 5. WHY CHOOSE US                             -->
+  <!-- ============================================ -->
+  <section class="why-us section" id="why-us">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">Why Choose Us</h2>
+        <p class="section__subtitle">What makes CareerCode Academy the right launchpad for your tech career.</p>
+      </div>
+      <div class="why-us__grid">
+
+        <article class="card why-us__card">
+          <div class="why-us__icon">&#9733;</div>
+          <h3 class="why-us__title">Expert Mentors</h3>
+          <p>Learn from industry professionals with years of real-world experience in top tech companies.</p>
+        </article>
+
+        <article class="card why-us__card">
+          <div class="why-us__icon">&#9998;</div>
+          <h3 class="why-us__title">Hands-on Projects</h3>
+          <p>Build real websites and applications — not toy exercises — to fill your portfolio.</p>
+        </article>
+
+        <article class="card why-us__card">
+          <div class="why-us__icon">&#8599;</div>
+          <h3 class="why-us__title">Career Guidance</h3>
+          <p>Get resume reviews, interview prep, and job search strategies from our career coaches.</p>
+        </article>
+
+        <article class="card why-us__card">
+          <div class="why-us__icon">&#10003;</div>
+          <h3 class="why-us__title">Certificates</h3>
+          <p>Earn industry-recognized certificates upon completion of each course to boost your resume.</p>
+        </article>
+
+        <article class="card why-us__card">
+          <div class="why-us__icon">&#9829;</div>
+          <h3 class="why-us__title">Community Support</h3>
+          <p>Join a vibrant community of learners and mentors who help each other grow every day.</p>
+        </article>
+
+        <article class="card why-us__card">
+          <div class="why-us__icon">&#8635;</div>
+          <h3 class="why-us__title">Flexible Learning</h3>
+          <p>Study at your own pace with lifetime access to course materials and regular content updates.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 6. STUDENT TESTIMONIALS                      -->
+  <!-- ============================================ -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">What Our Students Say</h2>
+        <p class="section__subtitle">Hear from graduates who transformed their careers through CareerCode Academy.</p>
+      </div>
+      <div class="testimonials__grid">
+
+        <article class="card testimonial-card">
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__text">"CareerCode Academy completely changed my life. I went from knowing nothing about code to landing my first frontend developer job in just 6 months."</p>
+          <div class="testimonial-card__author">
+            <img src="images/avatar-1.svg" alt="Sarah Johnson" class="testimonial-card__avatar" width="48" height="48">
+            <div>
+              <h4 class="testimonial-card__name">Sarah Johnson</h4>
+              <p class="testimonial-card__role">Frontend Developer at TechCo</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card testimonial-card">
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__text">"The project-based approach made all the difference. I built my portfolio as I learned, and that's what got me hired. Highly recommend!"</p>
+          <div class="testimonial-card__author">
+            <img src="images/avatar-2.svg" alt="Michael Chen" class="testimonial-card__avatar" width="48" height="48">
+            <div>
+              <h4 class="testimonial-card__name">Michael Chen</h4>
+              <p class="testimonial-card__role">UI Developer at DesignStudio</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card testimonial-card">
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__text">"The mentors are incredibly supportive and the curriculum is always up to date. I felt confident applying for jobs after completing just three courses."</p>
+          <div class="testimonial-card__author">
+            <img src="images/avatar-3.svg" alt="Priya Patel" class="testimonial-card__avatar" width="48" height="48">
+            <div>
+              <h4 class="testimonial-card__name">Priya Patel</h4>
+              <p class="testimonial-card__role">Web Developer at StartupXYZ</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 7. STATISTICS SECTION                        -->
+  <!-- ============================================ -->
+  <section class="stats section" id="stats">
+    <div class="container">
+      <div class="stats__grid">
+
+        <div class="stats__item">
+          <span class="stats__number">10,000+</span>
+          <span class="stats__label">Students Trained</span>
+        </div>
+
+        <div class="stats__item">
+          <span class="stats__number">15+</span>
+          <span class="stats__label">Courses Available</span>
+        </div>
+
+        <div class="stats__item">
+          <span class="stats__number">5,000+</span>
+          <span class="stats__label">Projects Completed</span>
+        </div>
+
+        <div class="stats__item">
+          <span class="stats__number">1,200+</span>
+          <span class="stats__label">Success Stories</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 8. PRICING SECTION                           -->
+  <!-- ============================================ -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">Choose Your Plan</h2>
+        <p class="section__subtitle">Start your learning journey today with a plan that fits your goals.</p>
+      </div>
+      <div class="pricing__grid">
+
+        <article class="card pricing-card">
+          <h3 class="pricing-card__title">Beginner</h3>
+          <p class="pricing-card__price"><span class="pricing-card__currency">$</span>29<span class="pricing-card__period">/month</span></p>
+          <ul class="pricing-card__features">
+            <li>Access to 5 beginner courses</li>
+            <li>Community forum access</li>
+            <li>Basic project reviews</li>
+            <li>Certificate of completion</li>
+            <li>Email support</li>
+          </ul>
+          <a href="#" class="btn btn--outline pricing-card__btn">Get Started</a>
+        </article>
+
+        <article class="card pricing-card pricing-card--featured">
+          <span class="pricing-card__badge">Recommended</span>
+          <h3 class="pricing-card__title">Professional</h3>
+          <p class="pricing-card__price"><span class="pricing-card__currency">$</span>59<span class="pricing-card__period">/month</span></p>
+          <ul class="pricing-card__features">
+            <li>Access to all courses</li>
+            <li>Priority community support</li>
+            <li>Detailed project reviews</li>
+            <li>Career coaching sessions</li>
+            <li>Resume & portfolio review</li>
+            <li>Certificate of completion</li>
+          </ul>
+          <a href="#" class="btn btn--primary pricing-card__btn">Get Started</a>
+        </article>
+
+        <article class="card pricing-card">
+          <h3 class="pricing-card__title">Premium</h3>
+          <p class="pricing-card__price"><span class="pricing-card__currency">$</span>99<span class="pricing-card__period">/month</span></p>
+          <ul class="pricing-card__features">
+            <li>Everything in Professional</li>
+            <li>1-on-1 mentorship sessions</li>
+            <li>Live weekly workshops</li>
+            <li>Interview preparation</li>
+            <li>Job placement assistance</li>
+            <li>Lifetime access to all content</li>
+          </ul>
+          <a href="#" class="btn btn--outline pricing-card__btn">Get Started</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 9. STUDENT PROJECTS GALLERY                  -->
+  <!-- ============================================ -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">Student Projects Gallery</h2>
+        <p class="section__subtitle">See what our students have built. Get inspired and start creating your own projects.</p>
+      </div>
+      <div class="gallery__grid">
+        <figure class="gallery__item gallery__item--wide">
+          <img src="images/gallery-1.svg" alt="E-commerce website project by student" class="gallery__image" width="400" height="300">
+          <figcaption class="gallery__caption">E-Commerce Platform</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="images/gallery-2.svg" alt="Portfolio website project" class="gallery__image" width="400" height="300">
+          <figcaption class="gallery__caption">Personal Portfolio</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="images/gallery-3.svg" alt="Blog layout project" class="gallery__image" width="400" height="300">
+          <figcaption class="gallery__caption">Blog Design</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="images/gallery-4.svg" alt="Dashboard UI project" class="gallery__image" width="400" height="300">
+          <figcaption class="gallery__caption">Admin Dashboard</figcaption>
+        </figure>
+        <figure class="gallery__item gallery__item--tall">
+          <img src="images/gallery-5.svg" alt="Restaurant website project" class="gallery__image" width="400" height="300">
+          <figcaption class="gallery__caption">Restaurant Website</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="images/gallery-6.svg" alt="Landing page project" class="gallery__image" width="400" height="300">
+          <figcaption class="gallery__caption">Landing Page</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 10. FAQ SECTION                              -->
+  <!-- ============================================ -->
+  <section class="faq section" id="faq">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">Frequently Asked Questions</h2>
+        <p class="section__subtitle">Got questions? We've got answers. Here's what students most commonly ask us.</p>
+      </div>
+      <div class="faq__list">
+
+        <details class="faq__item" open>
+          <summary class="faq__question">Do I need any prior coding experience?</summary>
+          <p class="faq__answer">Not at all! Our Beginner track is designed for absolute beginners. We start from the very basics and guide you step by step.</p>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">How long does it take to complete a course?</summary>
+          <p class="faq__answer">Each course is self-paced. On average, students complete a course in 4–6 weeks by dedicating 5–7 hours per week to learning and practice.</p>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Will I receive a certificate after completing a course?</summary>
+          <p class="faq__answer">Yes! Every course comes with a certificate of completion that you can add to your LinkedIn profile and resume.</p>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Can I switch plans after subscribing?</summary>
+          <p class="faq__answer">Absolutely. You can upgrade or downgrade your plan at any time. The price difference will be prorated for the remainder of your billing cycle.</p>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Do you offer job placement assistance?</summary>
+          <p class="faq__answer">Our Premium plan includes job placement assistance, including resume review, interview prep, and connections to our hiring partner network.</p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 11. CONTACT SECTION                          -->
+  <!-- ============================================ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">Get In Touch</h2>
+        <p class="section__subtitle">Have a question or want to learn more? We'd love to hear from you.</p>
+      </div>
+      <div class="contact__grid">
+        <form class="contact__form" action="#" method="POST" novalidate>
+          <div class="contact__form-group">
+            <label for="name" class="contact__label">Full Name</label>
+            <input type="text" id="name" name="name" class="contact__input" placeholder="Enter your full name" required>
+          </div>
+          <div class="contact__form-group">
+            <label for="email" class="contact__label">Email Address</label>
+            <input type="email" id="email" name="email" class="contact__input" placeholder="Enter your email address" required>
+          </div>
+          <div class="contact__form-group">
+            <label for="phone" class="contact__label">Phone Number</label>
+            <input type="tel" id="phone" name="phone" class="contact__input" placeholder="Enter your phone number">
+          </div>
+          <div class="contact__form-group">
+            <label for="message" class="contact__label">Message</label>
+            <textarea id="message" name="message" class="contact__input contact__textarea" placeholder="Write your message here..." rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg contact__btn">Send Message</button>
+        </form>
+        <div class="contact__info">
+          <article class="contact__info-item">
+            <h3 class="contact__info-title">Email</h3>
+            <p>hello@careercode.academy</p>
+          </article>
+          <article class="contact__info-item">
+            <h3 class="contact__info-title">Phone</h3>
+            <p>+1 (555) 123-4567</p>
+          </article>
+          <article class="contact__info-item">
+            <h3 class="contact__info-title">Address</h3>
+            <p>123 Tech Street, Suite 200<br>San Francisco, CA 94105</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 12. FOOTER                                   -->
+  <!-- ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__col">
+          <a href="#" class="footer__logo">&#60;/&#62; CareerCode Academy</a>
+          <p class="footer__desc">Empowering the next generation of web developers through practical, project-based learning.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Facebook">&#120143;</a>
+            <a href="#" class="footer__social-link" aria-label="Twitter">&#120156;</a>
+            <a href="#" class="footer__social-link" aria-label="LinkedIn">&#120134;</a>
+            <a href="#" class="footer__social-link" aria-label="GitHub">&#120055;</a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__col-title">Quick Links</h3>
+          <ul class="footer__list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__col-title">Courses</h3>
+          <ul class="footer__list">
+            <li><a href="#">HTML Fundamentals</a></li>
+            <li><a href="#">CSS Fundamentals</a></li>
+            <li><a href="#">Responsive Web Design</a></li>
+            <li><a href="#">Flexbox & Grid Mastery</a></li>
+            <li><a href="#">Portfolio Development</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__col-title">Contact Info</h3>
+          <ul class="footer__list">
+            <li>hello@careercode.academy</li>
+            <li>+1 (555) 123-4567</li>
+            <li>123 Tech Street, Suite 200<br>San Francisco, CA 94105</li>
+          </ul>
+        </div>
+
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 CareerCode Academy. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#fd79a8" fill-opacity="0.1"/>
+  <rect x="50" y="30" width="300" height="180" rx="8" fill="#fd79a8" fill-opacity="0.2"/>
+  <rect x="50" y="225" width="300" height="4" rx="2" fill="#fd79a8" fill-opacity="0.25"/>
+  <rect x="50" y="240" width="200" height="4" rx="2" fill="#fd79a8" fill-opacity="0.15"/>
+  <rect x="50" y="255" width="160" height="4" rx="2" fill="#fd79a8" fill-opacity="0.15"/>
+  <text x="200" y="280" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#fd79a8" fill-opacity="0.6">Blog Design</text>
+</svg>

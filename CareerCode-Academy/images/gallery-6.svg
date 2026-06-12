@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#0984e3" fill-opacity="0.1"/>
+  <rect x="80" y="40" width="240" height="40" rx="6" fill="#0984e3" fill-opacity="0.3"/>
+  <rect x="100" y="95" width="200" height="16" rx="8" fill="#0984e3" fill-opacity="0.2"/>
+  <rect x="80" y="130" width="240" height="44" rx="22" fill="#0984e3" fill-opacity="0.25"/>
+  <rect x="80" y="195" width="110" height="70" rx="8" fill="#0984e3" fill-opacity="0.15"/>
+  <rect x="210" y="195" width="110" height="70" rx="8" fill="#0984e3" fill-opacity="0.15"/>
+  <text x="200" y="280" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#0984e3" fill-opacity="0.6">Landing Page</text>
+</svg>
